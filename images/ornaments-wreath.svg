@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="bgMood" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#193d35" />
+      <stop offset="65%" stop-color="#0c201d" />
+      <stop offset="100%" stop-color="#061210" />
+    </radialGradient>
+    <radialGradient id="baubleRed" cx="34%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#ff8a92" />
+      <stop offset="28%" stop-color="#d62d3a" />
+      <stop offset="72%" stop-color="#8a141e" />
+      <stop offset="100%" stop-color="#4d090f" />
+    </radialGradient>
+    <radialGradient id="baubleGold" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#fff8d9" />
+      <stop offset="30%" stop-color="#f4c66a" />
+      <stop offset="76%" stop-color="#b57d24" />
+      <stop offset="100%" stop-color="#69420e" />
+    </radialGradient>
+    <radialGradient id="baubleGreen" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#9fe0c2" />
+      <stop offset="32%" stop-color="#2c8260" />
+      <stop offset="76%" stop-color="#124230" />
+      <stop offset="100%" stop-color="#082419" />
+    </radialGradient>
+    <radialGradient id="bokehGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffebb3" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#f4b951" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#f4b951" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="capGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8f631c" />
+      <stop offset="48%" stop-color="#fae0a5" />
+      <stop offset="100%" stop-color="#8f631c" />
+    </linearGradient>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Rich evergreen backdrop -->
+  <rect width="800" height="500" fill="url(#bgMood)" />
+
+  <!-- Warm golden bokeh fairy lights -->
+  <g>
+    <circle cx="132" cy="112" r="56" fill="url(#bokehGold)" opacity="0.58" />
+    <circle cx="240" cy="240" r="78" fill="url(#bokehGold)" opacity="0.32" />
+    <circle cx="420" cy="96" r="64" fill="url(#bokehGold)" opacity="0.42" />
+    <circle cx="630" cy="156" r="88" fill="url(#bokehGold)" opacity="0.48" />
+    <circle cx="520" cy="368" r="72" fill="url(#bokehGold)" opacity="0.34" />
+    <circle cx="180" cy="402" r="66" fill="url(#bokehGold)" opacity="0.32" />
+    <circle cx="712" cy="340" r="52" fill="url(#bokehGold)" opacity="0.42" />
+    <circle cx="342" cy="316" r="36" fill="url(#bokehGold)" opacity="0.52" />
+  </g>
+
+  <!-- Pine needles / garland framing top & sides -->
+  <g stroke="#1b5941" stroke-linecap="round" fill="none" opacity="0.92">
+    <path d="M-20 40 Q180 96 420 58 T820 36" stroke="#2c1d14" stroke-width="10" />
+    <!-- Top pine sprigs -->
+    <g stroke-width="4.5">
+      <path d="M40 52 L16 108 M48 54 L46 116 M62 56 L84 112 M110 64 L82 126 M124 66 L128 128 M140 68 L170 120" />
+      <path d="M210 72 L182 132 M226 72 L226 138 M242 70 L274 128 M312 68 L286 126 M326 66 L332 130 M342 64 L374 118" />
+      <path d="M452 54 L424 116 M468 52 L468 120 M484 50 L516 108 M558 46 L528 106 M574 44 L580 108 M590 42 L624 98" />
+      <path d="M664 40 L638 102 M682 40 L688 106 M700 38 L734 94 M748 36 L726 98 M766 36 L782 96" />
+    </g>
+    <!-- Frosted needle highlights -->
+    <g stroke="#439672" stroke-width="2.2" opacity="0.7">
+      <path d="M44 54 L26 98 M122 66 L112 118 M224 72 L212 126 M328 66 L320 116 M466 52 L456 106 M572 44 L566 96 M682 40 L674 96" />
+    </g>
+  </g>
+
+  <!-- Hanging golden strings -->
+  <g stroke="#f4c66a" stroke-width="2" opacity="0.88">
+    <line x1="210" y1="68" x2="210" y2="218" />
+    <line x1="404" y1="54" x2="404" y2="196" />
+    <line x1="598" y1="42" x2="598" y2="232" />
+  </g>
+
+  <!-- Bauble 1: Large Gold (left) -->
+  <g filter="url(#drop)">
+    <circle cx="210" cy="212" r="9" fill="none" stroke="#fae0a5" stroke-width="3" />
+    <rect x="193" y="218" width="34" height="22" rx="5" fill="url(#capGrad)" />
+    <circle cx="210" cy="304" r="72" fill="url(#baubleGold)" />
+    <!-- Delicate band ornament pattern -->
+    <path d="M140 304 Q210 330 280 304" fill="none" stroke="rgba(255,250,224,0.48)" stroke-width="3" />
+    <path d="M142 316 Q210 342 278 316" fill="none" stroke="rgba(122,74,14,0.3)" stroke-width="2" stroke-dasharray="6 6" />
+    <!-- Specular shine -->
+    <ellipse cx="182" cy="272" rx="18" ry="11" transform="rotate(-32 182 272)" fill="#ffffff" opacity="0.52" />
+  </g>
+
+  <!-- Bauble 2: Hero Crimson (center) -->
+  <g filter="url(#drop)">
+    <circle cx="404" cy="190" r="10" fill="none" stroke="#fae0a5" stroke-width="3.2" />
+    <rect x="384" y="196" width="40" height="26" rx="5" fill="url(#capGrad)" />
+    <circle cx="404" cy="302" r="90" fill="url(#baubleRed)" />
+    <!-- Decorative star snowflake motif on hero bauble -->
+    <g stroke="rgba(255, 232, 168, 0.72)" stroke-width="2.6" stroke-linecap="round">
+      <line x1="404" y1="274" x2="404" y2="330" />
+      <line x1="376" y1="302" x2="432" y2="302" />
+      <line x1="384" y1="282" x2="424" y2="322" />
+      <line x1="424" y1="282" x2="384" y2="322" />
+    </g>
+    <circle cx="404" cy="302" r="9" fill="#fae0a5" opacity="0.82" />
+    <!-- Gloss reflection -->
+    <ellipse cx="366" cy="260" rx="24" ry="14" transform="rotate(-34 366 260)" fill="#ffffff" opacity="0.45" />
+    <circle cx="384" cy="242" r="5" fill="#ffffff" opacity="0.55" />
+  </g>
+
+  <!-- Bauble 3: Emerald Pine (right) -->
+  <g filter="url(#drop)">
+    <circle cx="598" cy="226" r="8.5" fill="none" stroke="#fae0a5" stroke-width="2.8" />
+    <rect x="582" y="232" width="32" height="20" rx="4" fill="url(#capGrad)" />
+    <circle cx="598" cy="312" r="68" fill="url(#baubleGreen)" />
+    <path d="M532 312 Q598 334 664 312" fill="none" stroke="rgba(244,198,106,0.58)" stroke-width="3" />
+    <ellipse cx="570" cy="282" rx="16" ry="10" transform="rotate(-32 570 282)" fill="#ffffff" opacity="0.42" />
+  </g>
+
+  <!-- Holly leaves & bright red berries (bottom corners) -->
+  <g>
+    <path d="M90 448 Q64 404 118 402 Q132 426 112 456 Z" fill="#1d6648" />
+    <path d="M126 458 Q154 416 196 438 Q174 468 134 468 Z" fill="#144d35" />
+    <circle cx="116" cy="452" r="10" fill="#d92b38" /><circle cx="113" cy="449" r="3" fill="#ff9aa2" />
+    <circle cx="132" cy="442" r="9" fill="#b81f2a" /><circle cx="129" cy="439" r="2.6" fill="#ff9aa2" />
+    <circle cx="130" cy="462" r="8.5" fill="#e03a46" /><circle cx="127" cy="459" r="2.5" fill="#ff9aa2" />
+
+    <path d="M708 446 Q678 404 634 422 Q646 456 692 458 Z" fill="#144d35" />
+    <path d="M694 454 Q730 414 756 444 Q734 472 698 464 Z" fill="#1d6648" />
+    <circle cx="696" cy="448" r="9.5" fill="#d92b38" /><circle cx="693" cy="445" r="2.8" fill="#ff9aa2" />
+    <circle cx="680" cy="458" r="8.5" fill="#b81f2a" /><circle cx="677" cy="455" r="2.4" fill="#ff9aa2" />
+    <circle cx="712" cy="458" r="8.5" fill="#e03a46" /><circle cx="709" cy="455" r="2.4" fill="#ff9aa2" />
+  </g>
+
+  <!-- Twinkling golden sparkle stars -->
+  <g fill="#fff2c2">
+    <path d="M312 132 L315 144 L327 147 L315 150 L312 162 L309 150 L297 147 L309 144 Z" />
+    <path d="M510 154 L512.5 163 L521 165.5 L512.5 168 L510 177 L507.5 168 L499 165.5 L507.5 163 Z" />
+    <path d="M128 242 L130 249 L137 251 L130 253 L128 260 L126 253 L119 251 L126 249 Z" opacity="0.85" />
+    <path d="M708 214 L710 221 L717 223 L710 225 L708 232 L706 225 L699 223 L706 221 Z" opacity="0.85" />
+  </g>
+</svg>
